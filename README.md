@@ -6,11 +6,11 @@
 # Features
 # 特征
 
-- Faster verification with multithreading.  
-- Quickly checks emails in your list.
-- No need for proxy configurations.
-- Handles verification without captcha problems.
-- Ensures precise verification.
+- Faster verification with multithreading
+- Quickly checks emails in your list
+- No need for proxy configurations
+- Handles verification without captcha problems
+- Ensures precise verification
 
 - 多线程加速验证，效率更高
 - 快速检查列表中的邮箱
